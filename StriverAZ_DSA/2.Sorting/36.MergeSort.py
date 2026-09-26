@@ -47,7 +47,7 @@ def mergeTwoSortedArr(arr, low, mid, high):
 
         # On the basis of index we merging the two arrau -
         i = low # for first array starting index to compare
-        j = mid + 1  # for second array starting index to compare
+        j = mid + 1  # for second array starting  index to compare
 
         temp = [] # to store new array i.e merge array each time.
 
